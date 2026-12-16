@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-212122-888F-GeneralPositionIntegerDistanceGraphInfiniteChromaticNumber",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "db564ce9c337e76790e96f2e723ba76352ef236310fa55b2d77e11b71cd5d870",
+      "source": {
+        "revision": "394e5409ce6c6a7f372c9e46d3a9765f1ed65142",
+        "path": "README.md",
+        "sha256": "226a7a2667387fec3d6f9c34910b9460851c95910bef3fb3c50b4f0a600a1a1f",
+        "authors": [
+          "Balázs Andrásfai",
+          "Paul Erdős"
+        ],
+        "locator": "Published pp. 227–231. The infinite chromatic-number question is indexed as the last sentence of Erdős Problem 130. The printed paragraph is pending verification.",
+        "prior_credit": "Erdős Problems credits Balázs Andrásfai and Paul Erdős for the question. Will Blair’s fixed Lean development gives a positive answer to the infinite chromatic-number question."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist an infinite general-position set $A\\subseteq\\mathbb{R}^2$ whose integer-distance graph $G_A$ has infinite chromatic number? Equivalently, can $A$ be chosen so that for every $k\\in\\mathbb{N}$, every map $c\\colon A\\to\\{i\\in\\mathbb{N}:i<k\\}$ assigns the same color to some adjacent pair?",
+          "title": "Infinite chromatic number of a general-position integer-distance graph",
+          "value": "The target makes the two general-position hypotheses explicit and asks for a single infinite point set whose graph requires infinitely many colors."
+        },
+        "zh": {
+          "statement": "是否存在无限的一般位置点集 $A\\subseteq\\mathbb{R}^2$，使其整数距离图 $G_A$ 的色数为无限？等价地，能否选取这样的 $A$，使得对每个 $k\\in\\mathbb{N}$，任意映射 $c\\colon A\\to\\{i\\in\\mathbb{N}:i<k\\}$ 都会给某一对相邻顶点分配相同颜色？",
+          "title": "一般位置平面点集的整数距离图能否具有无限色数",
+          "value": "此命题明确给出一般位置的两项条件，并要求同一个无限点集的整数距离图无法用有限种颜色正常着色。"
+        }
+      }
+    }
+  }
 }
